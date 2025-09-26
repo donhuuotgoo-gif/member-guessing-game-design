@@ -1,0 +1,16 @@
+BEGIN
+ SET T=1 to 100 Random Number
+ PRINT "1-100ийн хооронд нэг тоо оруул"
+ INPUT N
+WHILE T!=N DO
+IF T>N THEN
+ PRINT "Их байна"
+ INPUT N
+ELSE
+ PRINT "Бага байна"
+ INPUT N
+ENDIF
+ENDWHILE
+IF T==N THEN 
+PRINT "Зөв таарлаа."
+END
